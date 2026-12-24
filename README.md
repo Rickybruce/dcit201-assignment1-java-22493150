@@ -13,3 +13,13 @@ If the balance were public, other classes could directly access and manipulate i
 
 
 
+QUESTION 2:
+
+![img.png](img.png)
+
+Complier Error: \
+java: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+overridden method is final 
+
+Explanation - This is because the parent function is declared as final, meaning it cannot be overridden. Overriding it would change its implementation, which breaks the rules of final methods.
+
