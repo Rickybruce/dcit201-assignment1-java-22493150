@@ -23,3 +23,28 @@ overridden method is final
 
 Explanation - This is because the parent function is declared as final, meaning it cannot be overridden. Overriding it would change its implementation, which breaks the rules of final methods.
 
+QUESTION 3:\
+Compile-Time Polymorphism
+1. calculateBonus(Employee e) (calculates the default 10% bonus)\
+2. calculateBonus(Employee e, double percent) (calculates a custom percentage bonus)   
+
+Run-Time Polymorphism\
+1.calculatePay() overridden in HourlyEmployee and CommissionEmployee\
+2.getRole() overridden in HourlyEmployee, CommissionEmployee, and Intern\
+3. Calling e.calculatePay() inside Payroll.totalPayroll(Employee[] staff)
+4. Calling getRole() and calculatePay() inside Employee's toString() method   
+### Why Each Employee Prints the Correct Role in an `Employee[]` Array
+
+Even though the array's declared type is `Employee[]` (the reference type), each slot actually holds a specific subclass object in memory (`HourlyEmployee`, `CommissionEmployee`, `Intern`, or `Employee`).
+
+Because Java uses **dynamic method dispatch** at runtime, when `toString()` calls `getRole()` and `calculatePay()`, the JVM checks the **actual object** stored in that slot rather than the `Employee` reference type. As a result:
+
+* An `Intern` object runs `Intern.getRole()` (`"Intern"`)
+* A `CommissionEmployee` object runs `CommissionEmployee.getRole()` (`"Commission"`)
+* An `HourlyEmployee` object runs `HourlyEmployee.getRole()` (`"Hourly"`)
+
+This happens automatically even though the loop treats every element as an `Employee`.
+
+
+
+
