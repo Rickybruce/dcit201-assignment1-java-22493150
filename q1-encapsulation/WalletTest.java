@@ -28,7 +28,6 @@ public class WalletTest {
                 "Invalid PIN change: " + account1.changePin("9090", "123")
         );
 
-        account1.changePin("9090" , "2020");
 
         try {
             MoMoWallet account3 = new MoMoWallet("Joana Amissah", "232323230","2026");

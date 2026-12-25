@@ -17,7 +17,7 @@ public class SmsNotification extends Notification implements Schedulable{
     }
     @Override
     public  double getCost(){
-        return 0.05*(getMessage().length()/160);
+        return 0.05 * Math.ceil(getMessage().length() / 160.0);
     }
     @Override
     public String schedule(String dateTime) {

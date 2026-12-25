@@ -1,9 +1,9 @@
 // Name: Ricky Bruce Amissah | Student ID: 22493150 | Question 3: Polymorphism
 public class Intern extends Employee{
-    private int stipend=1200;
+    private static final double STIPEND = 1200.0;
 
     public Intern(String name, String staffId) {
-        super(name, staffId, 1200);
+        super(name, staffId, STIPEND);
     }
 
     @Override

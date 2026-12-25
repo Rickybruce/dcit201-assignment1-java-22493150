@@ -11,7 +11,7 @@ public class PushNotification extends Notification{
 
     @Override
     public  String getChannel(){
-        return "Push Norification";
+        return "Push Notification";
     }
     @Override
     public  double getCost(){

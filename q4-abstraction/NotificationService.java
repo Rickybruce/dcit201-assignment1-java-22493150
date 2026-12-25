@@ -1,8 +1,9 @@
 // Name: Ricky Bruce Amissah | Student ID: 22493150 | Question 4: Abstraction
 import java.util.ArrayList;
+import java.util.List;
 
 public class NotificationService {
-    ArrayList<Notification> notifications = new ArrayList<>();
+    private List<Notification> notifications = new ArrayList<>();
 
     public void add(Notification n){
         if(n == null){

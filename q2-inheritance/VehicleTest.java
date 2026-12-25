@@ -1,7 +1,4 @@
 // Name: Ricky Bruce Amissah | Student ID: 22493150 | Question 2: Inheritance
-import java.util.ArrayList;
-import java.util.List;
-
 public class VehicleTest {
     public static void main(String[] args) {
 
@@ -10,11 +7,11 @@ public class VehicleTest {
         IntercityBus vec3= new IntercityBus("103",8,80.99,"Benz");
         VipBus vec4 = new VipBus("105", 2,100,"Cadilac",false);
 
-        ArrayList<Vehicle> vehicles = new ArrayList<>(List.of(vec1, vec2, vec3, vec4));
+        Vehicle[] vehicles = {vec1, vec2, vec3, vec4};
 
         for(Vehicle v : vehicles){
             System.out.println(v.getDetails());
-            System.out.println(v.calculateFare(20));
+            System.out.printf("Fare for 20 km: GHS %.2f%n", v.calculateFare(20));
         }
     }
 }

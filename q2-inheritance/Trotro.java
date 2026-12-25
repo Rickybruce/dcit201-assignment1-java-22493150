@@ -1,6 +1,6 @@
 // Name: Ricky Bruce Amissah | Student ID: 22493150 | Question 2: Inheritance
 public class Trotro extends Vehicle{
-    public String route;
+    private String route;
 
     public Trotro(String registrationNumber, int capacity, double baseFare, String route) {
         super(registrationNumber, capacity, baseFare);

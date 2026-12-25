@@ -1,7 +1,7 @@
 // Name: Ricky Bruce Amissah | Student ID: 22493150 | Question 4: Abstraction
 public abstract class Notification {
-    private String  recipient;
-    private String message;
+    private final String recipient;
+    private final String message;
 
     public Notification(String recipient, String message) {
         this.recipient = recipient;
