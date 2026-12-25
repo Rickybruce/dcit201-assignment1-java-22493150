@@ -46,5 +46,19 @@ Because Java uses **dynamic method dispatch** at runtime, when `toString()` call
 This happens automatically even though the loop treats every element as an `Employee`.
 
 
+### Question 4: Abstraction
 
+#### Attempting to Instantiate `Notification`
 
+**Compiler Error:**
+```text
+'Notification' is abstract; cannot be instantiated
+```
+
+**Explanation:**
+When a class is declared `abstract`, it is intentionally incomplete—it defines a shared blueprint with abstract methods (`getChannel()`, `isValidRecipient()`, and `getCost()`) that have no implementation. Because of this, Java does not allow you to create objects directly from it using `new Notification(...)`. It can only be extended by concrete subclasses (`SmsNotification`, `EmailNotification`, and `PushNotification`) that provide implementations for all of its abstract methods.
+
+#### Why `Notification` Is an Abstract Class and `Schedulable` Is an Interface
+
+* **`Notification` (Abstract Class):** Defines what a notification **is** and shares common state and behavior among all its subclasses. It holds instance fields (`recipient` and `message`), a constructor, getters, and a concrete `final` method (`send()`), alongside its abstract methods. An interface cannot hold instance fields or a constructor.
+* **`Schedulable` (Interface):** Defines an optional capability—what a class **can do**—rather than what it is. It contains only the abstract method `schedule(String dateTime)` and no instance state. Making it an interface allows `SmsNotification` and `EmailNotification` to implement scheduling while `PushNotification` (which is not schedulable) leaves it out.
