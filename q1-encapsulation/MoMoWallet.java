@@ -1,3 +1,4 @@
+// Name: Ricky Bruce Amissah | Student ID: 22493150 | Question 1: Encapsulation
 public class MoMoWallet {
     private String ownerName;
     private final String phoneNumber;

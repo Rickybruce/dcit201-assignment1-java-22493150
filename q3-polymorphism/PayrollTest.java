@@ -1,3 +1,4 @@
+// Name: Ricky Bruce Amissah | Student ID: 22493150 | Question 3: Polymorphism
 public class PayrollTest {
     public static void main(String[] args) {
         Employee[] staff = {

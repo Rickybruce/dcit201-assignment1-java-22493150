@@ -1,3 +1,4 @@
+// Name: Ricky Bruce Amissah | Student ID: 22493150 | Question 2: Inheritance
 public class Trotro extends Vehicle{
     public String route;
 

@@ -1,3 +1,4 @@
+// Name: Ricky Bruce Amissah | Student ID: 22493150 | Question 3: Polymorphism
 public class Payroll {
     public static double totalPayroll(Employee[] staff){
        double total = 0;

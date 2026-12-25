@@ -1,3 +1,4 @@
+// Name: Ricky Bruce Amissah | Student ID: 22493150 | Question 1: Encapsulation
 public class WalletTest {
     public static void main(String[] args) {
         MoMoWallet account1 = new MoMoWallet("Ricky Bruce Amissah", "0508800191", "9090");

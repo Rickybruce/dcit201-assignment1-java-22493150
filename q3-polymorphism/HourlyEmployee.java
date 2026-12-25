@@ -1,3 +1,4 @@
+// Name: Ricky Bruce Amissah | Student ID: 22493150 | Question 3: Polymorphism
 public class HourlyEmployee extends Employee{
     private double hourlyRate;
     private double hoursWorked;
